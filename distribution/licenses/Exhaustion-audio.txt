@@ -1,0 +1,24 @@
+Exhaustion breathing audio — attribution and license
+
+Work: Exhaustion
+Original author: Isoku
+Original uploader/attribution party: Step Modifications
+Source: https://www.nexusmods.com/skyrim/mods/48172
+SE port by ToosTruus: https://www.nexusmods.com/skyrimspecialedition/mods/22752
+
+The original mod page releases this material under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Scope: the 11 breath_f_*.wav and breath_m_*.wav files in
+Sound/FX/ExhaustionLipSync. The files are byte-identical to their originals
+in the Exhaustion SE 4.1 archive; only their installation directory changes.
+They are not AI-generated and no endorsement is implied.
+
+Retain attribution and the license link; commercial use is not permitted.
+Adaptations of this material must retain the same license. Do not impose
+additional legal or technical restrictions on the licensed audio.
+The original page explicitly permits earning Nexus Donation Points.
+
+Other bundled components retain their own applicable terms; see their notices.
